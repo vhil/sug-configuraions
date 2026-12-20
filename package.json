@@ -4,7 +4,7 @@
 	"description": "Solution Build",
 	"main": "gulpfile.js",
 	"dependencies": {
-		"glob": "7.1.1",
+		"glob": "14.0.6",
 		"gulp": "3.9.1",
 		"gulp-color": "0.0.2",
 		"gulp-debug": "3.0.0",
